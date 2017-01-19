@@ -14,7 +14,7 @@ RUN apt-get update \
 
 tag 이름을 달아 주느것이 나중에 관리하기 용이함
 
-docker build --tag whatap-agent .
+docker build --tag kmkim-image.
 
 ```
 #!/bin/bash
@@ -41,6 +41,13 @@ if [ $# -eq 1 ]
                 exit
         fi
 ```
+# Run
+```
+#!/bin/bash
+CONTAINER_NAME_NUM=$1
+echo test$CONTAINER_NAME_NUM | docker run -i --name test$CONTAINER_NAME_NUM kmkim-image cat
+```
+
 #전체 이미지와 Docker 컨테이너 삭제
 ```
 #!/bin/bash
