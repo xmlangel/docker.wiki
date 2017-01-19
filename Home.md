@@ -42,12 +42,26 @@ if [ $# -eq 1 ]
         fi
 ```
 # Run
+
+run.sh
 ```
 #!/bin/bash
 CONTAINER_NAME_NUM=$1
 echo test$CONTAINER_NAME_NUM | docker run -i --name test$CONTAINER_NAME_NUM kmkim-image cat
 ```
 
+여러개를 생성하여 테스트 할 때 loop 문을 이용하면 많은 Container 를 한꺼번에 쉽게 만들수 있음.
+loop.sh
+```
+#!/bin/bash
+CONTAINER_NAME_NUM=0
+END=1
+while [  $CONTAINER_NAME_NUM -lt $END ]; do
+   ./run.sh $CONTAINER_NAME_NUM
+   docker start agent$CONTAINER_NAME_NUM;docker exec -i -t test$CONTAINER_NAME_NUM bash -c "touch test.sh"
+   let CONTAINER_NAME_NUM=CONTAINER_NAME_NUM+1
+done
+```
 #전체 이미지와 Docker 컨테이너 삭제
 ```
 #!/bin/bash
