@@ -13,7 +13,7 @@ RUN apt-get update \
 
 #Build 하기.
 
-tag 이름을 달아 주느것이 나중에 관리하기 용이함
+tag 이름을 달아 주는것이 나중에 관리하기 용이함
 
 docker build --tag kmkim-image.
 
