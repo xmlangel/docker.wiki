@@ -1,4 +1,14 @@
 Welcome to the docker wiki!
+# Dockerfile 만들기
+- Dockerfile 을 만들어 이미지를 만들수 있다.
+- && 로 연결하면 Docker 이미지를 만들때 용량을 줄일수 있다.
+- 이유는 RUN 하나당 하나의 이미지를 만드므로.
+
+```
+FROM ubuntu:14.04
+RUN apt-get update \
+&& apt-get install vim wget sudo -y
+```
 
 #Build 하기.
 
