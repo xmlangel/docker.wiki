@@ -1,4 +1,13 @@
 Welcome to the docker wiki!
+
+# sudo 없이 사용하기
+docker는 기본적으로 root권한이 필요합니다. root가 아닌 사용자가 sudo없이 사용하려면 해당 사용자를 docker그룹에 추가합니다.
+````
+sudo usermod -aG docker $USER # 현재 접속중인 사용자에게 권한주기
+sudo usermod -aG docker your-user # your-user 사용자에게 권한주기
+````
+사용자가 로그인 중이라면 다시 로그인 후 권한이 적용됩니다.
+
 # Dockerfile 만들기
 - Dockerfile 을 만들어 이미지를 만들수 있다.
 - && 로 연결하면 Docker 이미지를 만들때 용량을 줄일수 있다.
