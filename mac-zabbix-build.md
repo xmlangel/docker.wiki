@@ -36,5 +36,10 @@ checking whether m
 *              <http://www.zabbix.com>                    *
 ***********************************************************
 
-
+➜  zabbix-3.4.1 make
+Making all in src
+Making all in libs
+...
+중략
+...
 ````
