@@ -54,7 +54,13 @@ agent : ./src/zabbix_agent/zabbix_agentd
 conf file: ./conf/zabbix_agentd.conf
 ```
 
-디릭토리 생성
+디릭토리 생성 및 파일복사
 ```
 sudo mkdir -p /usr/local/etc /usr/local/sbin
+
+```
+파일복사
+```
+sudo cp ./src/zabbix_agent/zabbix_agentd /usr/local/sbin/
+sudo cp ./conf/zabbix_agentd.conf /usr/local/etc/
 ```
