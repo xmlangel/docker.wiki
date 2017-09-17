@@ -64,3 +64,24 @@ sudo mkdir -p /usr/local/etc /usr/local/sbin
 sudo cp ./src/zabbix_agent/zabbix_agentd /usr/local/sbin/
 sudo cp ./conf/zabbix_agentd.conf /usr/local/etc/
 ```
+
+실행파일작성
+sudo vi /Library/LaunchDaemons/org.zabbix.zabbix_agent.plist
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>org.zabbix.zabbix_agent</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/sbin/zabbix_agentd</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>UserName</key>
+	<string>zabbix-agent</string>
+</dict>
+</plist>
+```
