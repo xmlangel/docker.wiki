@@ -1,3 +1,53 @@
+meminfo 의 경우는 host 의 메모리 정보를 보여준다. 도커의 정보를 보려면. 
+```
+root@agent-02:/proc# cat meminfo
+MemTotal:        2047036 kB
+MemFree:           71832 kB
+MemAvailable:      22512 kB
+Buffers:            2008 kB
+Cached:            57652 kB
+SwapCached:        42740 kB
+Active:          1324424 kB
+Inactive:         519380 kB
+Active(anon):    1309528 kB
+Inactive(anon):   503648 kB
+Active(file):      14896 kB
+Inactive(file):    15732 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:       1048572 kB
+SwapFree:              0 kB
+Dirty:               120 kB
+Writeback:             0 kB
+AnonPages:       1782028 kB
+Mapped:            44916 kB
+Shmem:             28932 kB
+Slab:              61800 kB
+SReclaimable:      21252 kB
+SUnreclaim:        40548 kB
+KernelStack:       11168 kB
+PageTables:        37484 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     2072088 kB
+Committed_AS:    4110204 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+AnonHugePages:     12288 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+DirectMap4k:      143360 kB
+DirectMap2M:     1953792 kB
+DirectMap1G:     3145728 kB
+```
+
 /sys/fs/cgroup/
 
 메모리 정보 memory.stat
