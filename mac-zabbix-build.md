@@ -46,3 +46,15 @@ Making all in upgrades
 make[1]: Nothing to be done for `all'.
 make[1]: Nothing to be done for `all-am'.
 ````
+
+Agent의 경로는 아래와 같다.
+
+```
+agent : ./src/zabbix_agent/zabbix_agentd
+conf file: ./conf/zabbix_agentd.conf
+```
+
+디릭토리 생성
+```
+sudo mkdir -p /usr/local/etc /usr/local/sbin
+```
