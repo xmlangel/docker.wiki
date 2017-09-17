@@ -11,4 +11,30 @@ cd zabbix-3.4.1
 
 ./configure --enable-agent
 
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... ./install-sh -c -d
+checking for gawk... no
+checking for mawk... no
+checking for nawk... no
+checking for awk... awk
+checking whether make sets $(MAKE)... yes
+checking whether m
+~~~~~~
+....
+중략
+....
+  Enable Java gateway:   no
+
+  LDAP support:          no
+  IPv6 support:          no
+
+***********************************************************
+*            Now run 'make install'                       *
+*                                                         *
+*            Thank you for using Zabbix!                  *
+*              <http://www.zabbix.com>                    *
+***********************************************************
+
+
 ````
