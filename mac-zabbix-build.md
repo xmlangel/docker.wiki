@@ -42,4 +42,7 @@ Making all in libs
 ...
 중략
 ...
+Making all in upgrades
+make[1]: Nothing to be done for `all'.
+make[1]: Nothing to be done for `all-am'.
 ````
