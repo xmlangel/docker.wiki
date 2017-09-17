@@ -7,4 +7,8 @@ http://sourceforge.net/projects/zabbix/files/ZABBIX%20Latest%20Stable/3.4.1/zabb
 ````
 tar -xvf zabbix-3.4.1.tar.gz
 
+cd zabbix-3.4.1
+
+./configure --enable-agent
+
 ````
