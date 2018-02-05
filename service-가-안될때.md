@@ -6,7 +6,7 @@ So, here a few steps on how to run CentOS with systemd inside a Docker container
 
 Pull centos image
 Set up a docker file like the one below:
-
+```
 FROM centos
 MAINTAINER “Yourname" <youremail@address.com>
 ENV container docker
@@ -22,8 +22,17 @@ rm -f /lib/systemd/system/basic.target.wants/*;\
 rm -f /lib/systemd/system/anaconda.target.wants/*;
 VOLUME [ “/sys/fs/cgroup” ]
 CMD [“/usr/sbin/init”]
+```
 
-Build it - docker build --rm -t centos7-systemd - < mydockerfile
-Run a container with docker run --privileged  -ti -e container=docker  -v /sys/fs/cgroup:/sys/fs/cgroup  centos7-systemd /usr/sbin/init
+Build it - 
+
+```
+docker build --rm -t centos7-systemd - < mydockerfile
+```
+
+Run a container with 
+```
+docker run --privileged  -ti -e container=docker  -v /sys/fs/cgroup:/sys/fs/cgroup  centos7-systemd /usr/sbin/init
+``
 
 You should have systemd in your container
